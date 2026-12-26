@@ -75,33 +75,80 @@ window.VELORA_PRODUCTS = [
 
         // Add as many images as you like.
         images: [
-          "images/products/core-tee-black-front.jpg",
-          "images/products/core-tee-black-back.jpg",
-          "images/products/core-tee-black-detail.jpg"
+          "images/products/Black.PNG",
+        
         ]
       },
 
       {
-        name: "Oat",
-        hex: "#d6cbbb",
+        name: "Grey",
+        hex: "#CFCFCF",
 
         images: [
-          "images/products/core-tee-oat-front.jpg",
-          "images/products/core-tee-oat-back.jpg",
-          "images/products/core-tee-oat-detail.jpg"
+          "images/products/Grey.PNG",
+      
         ]
       },
 
       {
-        name: "Stone",
-        hex: "#aaa69e",
+        name: "Maroon",
+        hex: "#800020",
 
         images: [
-          "images/products/core-tee-stone-front.jpg",
-          "images/products/core-tee-stone-back.jpg",
-          "images/products/core-tee-stone-detail.jpg"
+          "images/products/Maroon.PNG",
+          
         ]
-      }
+      },
+                {
+        name: "Midnight Blue",
+        hex: "#191970",
+
+        // Add as many images as you like.
+        images: [
+          "images/products/Mightnight Blue",
+        
+        ]
+      },
+                {
+        name: "Navy",
+        hex: "#1B2A41",
+
+        // Add as many images as you like.
+        images: [
+          "images/products/Navy.PNG",
+        
+        ]
+      },
+                {
+        name: "Red",
+        hex: "#B22222",
+
+        // Add as many images as you like.
+        images: [
+          "images/products/Red.PNG",
+        
+        ]
+      },
+                {
+        name: "White",
+        hex: "#FFFFFF",
+
+        // Add as many images as you like.
+        images: [
+          "images/products/White.PNG",
+        
+        ]
+      },
+                {
+        name: "Sand",
+        hex: "#C9BBA7",
+
+        // Add as many images as you like.
+        images: [
+          "images/products/Sand.PNG",
+        
+        ]
+      },
 
     ],
 
