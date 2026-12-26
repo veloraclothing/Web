@@ -1,4 +1,3 @@
-
 /*
 ==================================================
        VELORA CLOTHING — PRODUCT LIST
@@ -9,7 +8,7 @@ THIS IS THE MAIN FILE YOU EDIT TO MANAGE PRODUCTS.
 
 HOW TO ADD A PRODUCT:
 1. Copy one complete product block.
-2. Paste it before the final ]; 
+2. Paste it before the final ];
 3. Change the product details.
 4. Add your photographs to images/products/
 5. Save and upload to GitHub.
@@ -64,7 +63,6 @@ window.VELORA_PRODUCTS = [
     tag: "CORE PIECE",
     availability: "Available",
 
-    // MAIN PRODUCT IMAGE
     image: "images/products/Sand-Model.PNG",
 
     colours: [
@@ -72,88 +70,74 @@ window.VELORA_PRODUCTS = [
       {
         name: "Black",
         hex: "#202020",
-
-        // Add as many images as you like.
-        images: [ "images/products/Black.PNG",
-        images: [ "images/products/Black-Model.PNG",
-        
+        images: [
+          "images/products/Black.PNG",
+          "images/products/Black-Model.PNG"
         ]
       },
 
       {
         name: "Grey",
         hex: "#CFCFCF",
-
-        images: [ "images/products/Grey.PNG",
-        images: [ "images/products/Grey-Model.PNG",
-      
+        images: [
+          "images/products/Grey.PNG",
+          "images/products/Grey-Model.PNG"
         ]
       },
 
       {
         name: "Maroon",
         hex: "#800020",
-
         images: [
           "images/products/Maroon.PNG",
-          "images/products/Maroon-Model.PNG",
+          "images/products/Maroon-Model.PNG"
         ]
       },
-                {
+
+      {
         name: "Midnight Blue",
         hex: "#191970",
-
-        // Add as many images as you like.
         images: [
           "images/products/Midnight Blue.PNG",
-          "images/products/Midnight-Blue-Model.PNG",
-        
+          "images/products/Midnight-Blue-Model.PNG"
         ]
       },
-                {
+
+      {
         name: "Navy",
         hex: "#1B2A41",
-
-        // Add as many images as you like.
         images: [
           "images/products/Navy.PNG",
-          "images/products/Navy-Model.PNG",
-        
+          "images/products/Navy-Model.PNG"
         ]
       },
-                {
+
+      {
         name: "Red",
         hex: "#B22222",
-
-        // Add as many images as you like.
         images: [
           "images/products/Red.PNG",
-          "images/products/Red-Model.PNG",
-        
+          "images/products/Red-Model.PNG"
         ]
       },
-                {
+
+      {
         name: "White",
         hex: "#FFFFFF",
-
-        // Add as many images as you like.
         images: [
           "images/products/White.PNG",
-          "images/products/White-Model.PNG",
-        
+          "images/products/White-Model.PNG"
         ]
       },
-                {
+
+      {
         name: "Sand",
         hex: "#C9BBA7",
-
-        // Add as many images as you like.
         images: [
           "images/products/Sand.PNG",
-          "images/products/Sand-Model.PNG",
-        
+          "images/products/Sand-Model.PNG"
         ]
-      },
+      }
 
     ],
 
@@ -166,7 +150,7 @@ window.VELORA_PRODUCTS = [
   // ================================================
 
   {
-    id: "COMING SOON",
+    id: "everyday-tee",
     name: "COMING SOON",
     category: "T-Shirts",
     price: null,
@@ -174,7 +158,7 @@ window.VELORA_PRODUCTS = [
     description: "Add your T-shirt description here. Include fabric, fit and care details.",
 
     tag: "NEW ARRIVAL",
-    availability: "Out Of Stock",
+    availability: "Coming soon",
 
     image: "images/products/everyday-tee-white-front.jpg",
 
@@ -183,7 +167,6 @@ window.VELORA_PRODUCTS = [
       {
         name: "White",
         hex: "#f5f3ed",
-
         images: [
           "images/products/everyday-tee-white-front.jpg",
           "images/products/everyday-tee-white-back.jpg"
@@ -193,7 +176,6 @@ window.VELORA_PRODUCTS = [
       {
         name: "Black",
         hex: "#191919",
-
         images: [
           "images/products/everyday-tee-black-front.jpg",
           "images/products/everyday-tee-black-back.jpg"
@@ -203,7 +185,6 @@ window.VELORA_PRODUCTS = [
       {
         name: "Sand",
         hex: "#c9bba7",
-
         images: [
           "images/products/everyday-tee-sand-front.jpg",
           "images/products/everyday-tee-sand-back.jpg"
@@ -221,7 +202,7 @@ window.VELORA_PRODUCTS = [
   // ================================================
 
   {
-    id: "COMING SOON",
+    id: "form-tracksuit",
     name: "COMING SOON",
     category: "Tracksuits",
     price: null,
@@ -229,7 +210,7 @@ window.VELORA_PRODUCTS = [
     description: "Add your tracksuit description here. Include fabric, fit and care details.",
 
     tag: "THE SET",
-    availability: "Out Of Stock",
+    availability: "Coming soon",
 
     image: "images/products/form-tracksuit-black-front.jpg",
 
@@ -238,7 +219,6 @@ window.VELORA_PRODUCTS = [
       {
         name: "Black",
         hex: "#191919",
-
         images: [
           "images/products/form-tracksuit-black-front.jpg",
           "images/products/form-tracksuit-black-back.jpg",
@@ -249,7 +229,6 @@ window.VELORA_PRODUCTS = [
       {
         name: "Marl Grey",
         hex: "#898989",
-
         images: [
           "images/products/form-tracksuit-grey-front.jpg",
           "images/products/form-tracksuit-grey-back.jpg"
@@ -259,7 +238,6 @@ window.VELORA_PRODUCTS = [
       {
         name: "Oat",
         hex: "#d6cbbb",
-
         images: [
           "images/products/form-tracksuit-oat-front.jpg",
           "images/products/form-tracksuit-oat-back.jpg"
@@ -277,7 +255,7 @@ window.VELORA_PRODUCTS = [
   // ================================================
 
   {
-    id: "COMING SOON",
+    id: "studio-layer",
     name: "COMING SOON",
     category: "Other",
     price: null,
@@ -285,7 +263,7 @@ window.VELORA_PRODUCTS = [
     description: "Add a description for this item here.",
 
     tag: "COMING SOON",
-    availability: "Out Of Stock",
+    availability: "Coming soon",
 
     image: "images/products/studio-layer-charcoal-front.jpg",
 
@@ -294,7 +272,6 @@ window.VELORA_PRODUCTS = [
       {
         name: "Charcoal",
         hex: "#44413e",
-
         images: [
           "images/products/studio-layer-charcoal-front.jpg",
           "images/products/studio-layer-charcoal-back.jpg"
@@ -304,7 +281,6 @@ window.VELORA_PRODUCTS = [
       {
         name: "Ecru",
         hex: "#e4ddcf",
-
         images: [
           "images/products/studio-layer-ecru-front.jpg",
           "images/products/studio-layer-ecru-back.jpg"
