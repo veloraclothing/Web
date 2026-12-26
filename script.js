@@ -11,7 +11,100 @@ const grid = document.getElementById("productGrid");
 const modal = document.getElementById("productModal");
 const modalImage = document.getElementById("modalImage");
 
-// Create a clean product gallery.
+// Create popup and gallery styling.
+const veloraPopupStyle = document.createElement("style");
+
+veloraPopupStyle.textContent = `
+    #productModal {
+        box-sizing: border-box;
+        padding: 20px;
+        overflow-y: auto;
+    }
+
+    #productModal,
+    #productModal * {
+        box-sizing: border-box;
+    }
+
+    #productModal .modal-content,
+    #productModal .modal-card,
+    #productModal .modal-box,
+    #productModal .modal-inner,
+    #productModal .modal-dialog,
+    #productModal .product-modal-content {
+        width: min(900px, 100%);
+        max-width: 900px;
+        max-height: 90vh;
+        overflow-y: auto;
+        margin: auto;
+    }
+
+    #modalImage {
+        width: 100% !important;
+        height: clamp(280px, 48vh, 480px) !important;
+        min-height: 0 !important;
+        background-size: contain !important;
+        background-position: center !important;
+        background-repeat: no-repeat !important;
+        background-color: #f5f3ef;
+        border-radius: 4px;
+    }
+
+    #modalGallery {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        gap: 10px !important;
+        overflow-x: auto !important;
+        padding: 5px 0 12px !important;
+        max-width: 100%;
+    }
+
+    #modalGallery .velora-gallery-thumb {
+        flex: 0 0 65px !important;
+        width: 65px !important;
+        height: 80px !important;
+        padding: 0 !important;
+        overflow: hidden !important;
+        background: #f5f3ef;
+        border: 1px solid #dedbd5;
+        cursor: pointer;
+    }
+
+    #modalGallery .velora-gallery-thumb img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: contain !important;
+        display: block;
+    }
+
+    #modalGallery .velora-gallery-thumb.active {
+        border: 2px solid #222 !important;
+    }
+
+    @media (max-width: 600px) {
+        #productModal {
+            padding: 10px;
+        }
+
+        #modalImage {
+            height: 38vh !important;
+            min-height: 240px !important;
+        }
+
+        #productModal .modal-content,
+        #productModal .modal-card,
+        #productModal .modal-box,
+        #productModal .modal-inner,
+        #productModal .modal-dialog,
+        #productModal .product-modal-content {
+            max-height: 94vh;
+        }
+    }
+`;
+
+document.head.appendChild(veloraPopupStyle);
+
+// Create product gallery.
 let gallery = document.getElementById("modalGallery");
 
 if (modalImage && !gallery) {
@@ -28,7 +121,7 @@ function money(price) {
         : "£" + Number(price).toFixed(2);
 }
 
-// Get photographs for the selected colour.
+// Get photographs for selected colour.
 function getColourImages() {
     if (!activeProduct || !selectedColor) return [];
 
@@ -43,7 +136,7 @@ function getColourImages() {
     return [activeProduct.image];
 }
 
-// Update the main product photograph.
+// Update main product photograph.
 function updateProductImage() {
     if (!activeProduct || !selectedColor || !modalImage) return;
 
@@ -59,11 +152,14 @@ function updateProductImage() {
     const image = images[selectedImageIndex];
 
     modalImage.style.backgroundImage = `url("${image}")`;
+    modalImage.style.backgroundSize = "contain";
+    modalImage.style.backgroundPosition = "center";
+    modalImage.style.backgroundRepeat = "no-repeat";
 
     renderImageGallery();
 }
 
-// Display neat, consistent photo thumbnails.
+// Display product photo thumbnails.
 function renderImageGallery() {
     if (!gallery) return;
 
@@ -152,7 +248,7 @@ function renderProducts(filter = "All") {
     });
 }
 
-// Open product pop-up.
+// Open product popup.
 function openProduct(id) {
     activeProduct = products.find(p => p.id === id);
 
@@ -165,8 +261,6 @@ function openProduct(id) {
 
     selectedSize = null;
     selectedImageIndex = 0;
-
-    updateProductImage();
 
     document.getElementById("modalCategory").textContent =
         activeProduct.category.toUpperCase();
@@ -183,6 +277,7 @@ function openProduct(id) {
     document.getElementById("modalAvailability").textContent =
         activeProduct.availability || "Please enquire for availability";
 
+    updateProductImage();
     renderModalOptions();
 
     modal.classList.add("open");
@@ -217,7 +312,7 @@ function renderModalOptions() {
             </button>
         `).join("");
 
-    // Change colour and its photographs.
+    // Change colour and photographs.
     document.querySelectorAll("#modalSwatches .swatch").forEach(button => {
         button.addEventListener("click", () => {
             selectedColor =
@@ -239,7 +334,7 @@ function renderModalOptions() {
     });
 }
 
-// Close product pop-up.
+// Close product popup.
 function closeModal() {
     modal.classList.remove("open");
     modal.setAttribute("aria-hidden", "true");
