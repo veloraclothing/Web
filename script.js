@@ -5,9 +5,27 @@ const products = window.VELORA_PRODUCTS || [];
 let activeProduct = null;
 let selectedColor = null;
 let selectedSize = null;
+let selectedImageIndex = 0;
 
 const grid = document.getElementById("productGrid");
 const modal = document.getElementById("productModal");
+const modalImage = document.getElementById("modalImage");
+
+// Create the photo gallery automatically.
+let gallery = document.getElementById("modalGallery");
+
+if (modalImage && !gallery) {
+    gallery = document.createElement("div");
+    gallery.id = "modalGallery";
+
+    gallery.style.display = "flex";
+    gallery.style.flexWrap = "wrap";
+    gallery.style.gap = "10px";
+    gallery.style.marginTop = "12px";
+    gallery.style.overflowX = "auto";
+
+    modalImage.insertAdjacentElement("afterend", gallery);
+}
 
 function money(price) {
     return price === null || price === undefined || price === ""
@@ -15,11 +33,75 @@ function money(price) {
         : "£" + Number(price).toFixed(2);
 }
 
-function imageFallback(img) {
-    img.onerror = () => {
-        img.onerror = null;
-        img.src = "https://placehold.co/700x900/e7e1d7/39352f?text=Add+your+product+photo";
-    };
+function getColourImages() {
+    if (!activeProduct || !selectedColor) return [];
+
+    if (Array.isArray(selectedColor.images) && selectedColor.images.length) {
+        return selectedColor.images;
+    }
+
+    if (selectedColor.image) {
+        return [selectedColor.image];
+    }
+
+    return [activeProduct.image];
+}
+
+function updateProductImage() {
+    if (!activeProduct || !selectedColor || !modalImage) return;
+
+    const images = getColourImages();
+
+    if (!images.length) return;
+
+    selectedImageIndex = Math.min(
+        selectedImageIndex,
+        images.length - 1
+    );
+
+    const image = images[selectedImageIndex];
+
+    modalImage.style.backgroundImage = `url("${image}")`;
+
+    renderImageGallery();
+}
+
+function renderImageGallery() {
+    if (!gallery) return;
+
+    const images = getColourImages();
+
+    gallery.innerHTML = images.map((image, index) => `
+        <button
+            type="button"
+            class="velora-gallery-thumb"
+            data-image-index="${index}"
+            aria-label="View product photo ${index + 1}"
+            aria-pressed="${selectedImageIndex === index}"
+            style="
+                width: 65px;
+                height: 80px;
+                padding: 0;
+                overflow: hidden;
+                cursor: pointer;
+                border: 2px solid ${selectedImageIndex === index ? "#222" : "#ddd"};
+                background: #eee;
+                flex-shrink: 0;
+            ">
+            <img
+                src="${image}"
+                alt="Product photo ${index + 1}"
+                style="width:100%;height:100%;object-fit:cover;"
+                onerror="this.style.display='none'">
+        </button>
+    `).join("");
+
+    gallery.querySelectorAll(".velora-gallery-thumb").forEach(button => {
+        button.addEventListener("click", () => {
+            selectedImageIndex = Number(button.dataset.imageIndex);
+            updateProductImage();
+        });
+    });
 }
 
 function renderProducts(filter = "All") {
@@ -79,15 +161,6 @@ function renderProducts(filter = "All") {
     });
 }
 
-function updateProductImage() {
-    if (!activeProduct || !selectedColor) return;
-
-    const image = selectedColor.image || activeProduct.image;
-
-    document.getElementById("modalImage").style.backgroundImage =
-        `url("${image}")`;
-}
-
 function openProduct(id) {
     activeProduct = products.find(p => p.id === id);
 
@@ -99,6 +172,7 @@ function openProduct(id) {
     };
 
     selectedSize = null;
+    selectedImageIndex = 0;
 
     updateProductImage();
 
@@ -128,6 +202,7 @@ function renderModalOptions() {
     document.getElementById("modalSwatches").innerHTML =
         (activeProduct.colours || []).map((c, i) => `
             <button
+                type="button"
                 class="swatch ${selectedColor.name === c.name ? "selected" : ""}"
                 style="background:${c.hex}"
                 aria-label="${c.name}"
@@ -142,17 +217,20 @@ function renderModalOptions() {
     document.getElementById("modalSizes").innerHTML =
         (activeProduct.sizes || []).map(s => `
             <button
+                type="button"
                 class="size-choice ${selectedSize === s ? "selected" : ""}"
                 data-size="${s}">
                 ${s}
             </button>
         `).join("");
 
-    // Colour selection: update the product photograph.
-    document.querySelectorAll(".swatch").forEach(button => {
+    // Colour selection.
+    document.querySelectorAll("#modalSwatches .swatch").forEach(button => {
         button.addEventListener("click", () => {
             selectedColor =
                 activeProduct.colours[Number(button.dataset.index)];
+
+            selectedImageIndex = 0;
 
             updateProductImage();
             renderModalOptions();
@@ -160,7 +238,7 @@ function renderModalOptions() {
     });
 
     // Size selection.
-    document.querySelectorAll(".size-choice").forEach(button => {
+    document.querySelectorAll("#modalSizes .size-choice").forEach(button => {
         button.addEventListener("click", () => {
             selectedSize = button.dataset.size;
             renderModalOptions();
