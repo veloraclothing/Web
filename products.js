@@ -65,7 +65,7 @@ window.VELORA_PRODUCTS = [
     availability: "Available",
 
     // MAIN PRODUCT IMAGE
-    image: "images/products/core-tee-black-front.jpg",
+    image: "images/products/Sand.PNG",
 
     colours: [
 
