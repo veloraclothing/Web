@@ -1,84 +1,267 @@
+
 /*
-  VELORA PRODUCT LIST — THIS IS THE MAIN FILE YOU WILL EDIT.
+==================================================
+       VELORA CLOTHING — PRODUCT LIST
+             Everyday, elevated.
+==================================================
 
-  To add a product:
-  1. Copy one whole product block (from { to }, including the comma if needed).
-  2. Paste it underneath the others.
-  3. Change the id, name, category, price, description, image, colours and sizes.
-  4. Save the file and refresh your website.
+THIS IS THE MAIN FILE YOU EDIT TO MANAGE PRODUCTS.
 
-  IMAGE TIP:
-  Put your photo inside images/products/
-  Example: images/products/black-hoodie-front.jpg
-  Then write that exact path in the image field below.
+HOW TO ADD A PRODUCT:
+1. Copy one complete product block.
+2. Paste it before the final ]; 
+3. Change the product details.
+4. Add your photographs to images/products/
+5. Save and upload to GitHub.
 
-  PRICE:
-  Use a number such as 45.00. Use null if you want the website to say "Price on request".
+IMAGE FOLDER:
+All product photographs go inside:
+images/products/
 
-  AVAILABILITY options: "Available", "Limited availability", "Sold out", "Coming soon"
+IMPORTANT:
+Use the exact image filenames written below.
+
+PRICE:
+Use a number, e.g. 45.00
+Use null for "Price on request".
+
+AVAILABILITY:
+"Available"
+"Limited availability"
+"Sold out"
+"Coming soon"
+
+MULTIPLE COLOURS:
+Each colour can have its own photographs.
+
+MULTIPLE IMAGES:
+Add as many photographs as you need to the images
+array for each colour.
+
+NOTE:
+Your current website script displays one image at a
+time. The first image for each colour is used as the
+main image. Displaying a gallery of all images will
+require a further update to script.js and the website
+layout.
+==================================================
 */
+
 window.VELORA_PRODUCTS = [
+
+  // ================================================
+  // PRODUCT 1 — VELORA CORE TEE
+  // ================================================
+
   {
     id: "core-tee",
     name: "Velora Core Tee",
     category: "T-Shirts",
     price: 17.99,
-    description: "Add your hoodie description here. Include fabric, fit and care details.",
-    image: "images/products/ADD-YOUR-HOODIE-PHOTO.jpg",
+
+    description: "Premium everyday tee. Add your fabric, fit and care details.",
+
     tag: "CORE PIECE",
     availability: "Available",
+
+    // MAIN PRODUCT IMAGE
+    image: "images/products/core-tee-black-front.jpg",
+
     colours: [
-      { name: "Black", hex: "#202020" },
-      { name: "Oat", hex: "#d6cbbb" },
-      { name: "Stone", hex: "#aaa69e" }
+
+      {
+        name: "Black",
+        hex: "#202020",
+
+        // Add as many images as you like.
+        images: [
+          "images/products/core-tee-black-front.jpg",
+          "images/products/core-tee-black-back.jpg",
+          "images/products/core-tee-black-detail.jpg"
+        ]
+      },
+
+      {
+        name: "Oat",
+        hex: "#d6cbbb",
+
+        images: [
+          "images/products/core-tee-oat-front.jpg",
+          "images/products/core-tee-oat-back.jpg",
+          "images/products/core-tee-oat-detail.jpg"
+        ]
+      },
+
+      {
+        name: "Stone",
+        hex: "#aaa69e",
+
+        images: [
+          "images/products/core-tee-stone-front.jpg",
+          "images/products/core-tee-stone-back.jpg",
+          "images/products/core-tee-stone-detail.jpg"
+        ]
+      }
+
     ],
+
     sizes: ["XS", "S", "M", "L", "XL", "XXL"]
   },
+
+
+  // ================================================
+  // PRODUCT 2 — THE EVERYDAY TEE
+  // ================================================
+
   {
     id: "everyday-tee",
     name: "The Everyday Tee",
-    category: "T-shirts",
+    category: "T-Shirts",
     price: null,
+
     description: "Add your T-shirt description here. Include fabric, fit and care details.",
-    image: "images/products/ADD-YOUR-T-SHIRT-PHOTO.jpg",
+
     tag: "NEW ARRIVAL",
     availability: "Available",
+
+    image: "images/products/everyday-tee-white-front.jpg",
+
     colours: [
-      { name: "White", hex: "#f5f3ed" },
-      { name: "Black", hex: "#191919" },
-      { name: "Sand", hex: "#c9bba7" }
+
+      {
+        name: "White",
+        hex: "#f5f3ed",
+
+        images: [
+          "images/products/everyday-tee-white-front.jpg",
+          "images/products/everyday-tee-white-back.jpg"
+        ]
+      },
+
+      {
+        name: "Black",
+        hex: "#191919",
+
+        images: [
+          "images/products/everyday-tee-black-front.jpg",
+          "images/products/everyday-tee-black-back.jpg"
+        ]
+      },
+
+      {
+        name: "Sand",
+        hex: "#c9bba7",
+
+        images: [
+          "images/products/everyday-tee-sand-front.jpg",
+          "images/products/everyday-tee-sand-back.jpg"
+        ]
+      }
+
     ],
+
     sizes: ["XS", "S", "M", "L", "XL", "XXL"]
   },
+
+
+  // ================================================
+  // PRODUCT 3 — THE FORM TRACKSUIT
+  // ================================================
+
   {
     id: "form-tracksuit",
     name: "The Form Tracksuit",
     category: "Tracksuits",
     price: null,
+
     description: "Add your tracksuit description here. Include fabric, fit and care details.",
-    image: "images/products/ADD-YOUR-TRACKSUIT-PHOTO.jpg",
+
     tag: "THE SET",
     availability: "Available",
+
+    image: "images/products/form-tracksuit-black-front.jpg",
+
     colours: [
-      { name: "Black", hex: "#191919" },
-      { name: "Marl Grey", hex: "#898989" },
-      { name: "Oat", hex: "#d6cbbb" }
+
+      {
+        name: "Black",
+        hex: "#191919",
+
+        images: [
+          "images/products/form-tracksuit-black-front.jpg",
+          "images/products/form-tracksuit-black-back.jpg",
+          "images/products/form-tracksuit-black-detail.jpg"
+        ]
+      },
+
+      {
+        name: "Marl Grey",
+        hex: "#898989",
+
+        images: [
+          "images/products/form-tracksuit-grey-front.jpg",
+          "images/products/form-tracksuit-grey-back.jpg"
+        ]
+      },
+
+      {
+        name: "Oat",
+        hex: "#d6cbbb",
+
+        images: [
+          "images/products/form-tracksuit-oat-front.jpg",
+          "images/products/form-tracksuit-oat-back.jpg"
+        ]
+      }
+
     ],
+
     sizes: ["XS", "S", "M", "L", "XL", "XXL"]
   },
+
+
+  // ================================================
+  // PRODUCT 4 — THE STUDIO LAYER
+  // ================================================
+
   {
     id: "studio-layer",
     name: "The Studio Layer",
     category: "Other",
     price: null,
+
     description: "Add a description for this item here.",
-    image: "images/products/ADD-YOUR-OTHER-PRODUCT-PHOTO.jpg",
+
     tag: "COMING SOON",
     availability: "Coming soon",
+
+    image: "images/products/studio-layer-charcoal-front.jpg",
+
     colours: [
-      { name: "Charcoal", hex: "#44413e" },
-      { name: "Ecru", hex: "#e4ddcf" }
+
+      {
+        name: "Charcoal",
+        hex: "#44413e",
+
+        images: [
+          "images/products/studio-layer-charcoal-front.jpg",
+          "images/products/studio-layer-charcoal-back.jpg"
+        ]
+      },
+
+      {
+        name: "Ecru",
+        hex: "#e4ddcf",
+
+        images: [
+          "images/products/studio-layer-ecru-front.jpg",
+          "images/products/studio-layer-ecru-back.jpg"
+        ]
+      }
+
     ],
+
     sizes: ["S", "M", "L", "XL"]
   }
+
 ];
