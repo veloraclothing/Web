@@ -74,8 +74,7 @@ window.VELORA_PRODUCTS = [
         hex: "#202020",
 
         // Add as many images as you like.
-        images: [
-          "images/products/Black.PNG",
+        images: [ "images/products/Black.PNG",
         
         ]
       },
@@ -84,8 +83,7 @@ window.VELORA_PRODUCTS = [
         name: "Grey",
         hex: "#CFCFCF",
 
-        images: [
-          "images/products/Grey.PNG",
+        images: [ "images/products/Grey.PNG",
       
         ]
       },
