@@ -103,7 +103,7 @@ window.VELORA_PRODUCTS = [
 
         // Add as many images as you like.
         images: [
-          "images/products/Mightnight Blue",
+          "images/products/Midnight Blue.PNG",
         
         ]
       },
