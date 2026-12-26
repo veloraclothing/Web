@@ -159,15 +159,15 @@ window.VELORA_PRODUCTS = [
   // ================================================
 
   {
-    id: "everyday-tee",
-    name: "The Everyday Tee",
+    id: "COMING SOON",
+    name: "COMING SOON",
     category: "T-Shirts",
     price: null,
 
     description: "Add your T-shirt description here. Include fabric, fit and care details.",
 
     tag: "NEW ARRIVAL",
-    availability: "Available",
+    availability: "Out Of Stock",
 
     image: "images/products/everyday-tee-white-front.jpg",
 
@@ -214,15 +214,15 @@ window.VELORA_PRODUCTS = [
   // ================================================
 
   {
-    id: "form-tracksuit",
-    name: "The Form Tracksuit",
+    id: "COMING SOON",
+    name: "COMING SOON",
     category: "Tracksuits",
     price: null,
 
     description: "Add your tracksuit description here. Include fabric, fit and care details.",
 
     tag: "THE SET",
-    availability: "Available",
+    availability: "Out Of Stock",
 
     image: "images/products/form-tracksuit-black-front.jpg",
 
@@ -270,15 +270,15 @@ window.VELORA_PRODUCTS = [
   // ================================================
 
   {
-    id: "studio-layer",
-    name: "The Studio Layer",
+    id: "COMING SOON",
+    name: "COMING SOON",
     category: "Other",
     price: null,
 
     description: "Add a description for this item here.",
 
     tag: "COMING SOON",
-    availability: "Coming soon",
+    availability: "Out Of Stock",
 
     image: "images/products/studio-layer-charcoal-front.jpg",
 
