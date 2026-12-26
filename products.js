@@ -65,7 +65,7 @@ window.VELORA_PRODUCTS = [
     availability: "Available",
 
     // MAIN PRODUCT IMAGE
-    image: "images/products/Sand.PNG",
+    image: "images/products/Sand-Model.PNG",
 
     colours: [
 
@@ -75,6 +75,7 @@ window.VELORA_PRODUCTS = [
 
         // Add as many images as you like.
         images: [ "images/products/Black.PNG",
+        images: [ "images/products/Black-Model.PNG",
         
         ]
       },
@@ -84,6 +85,7 @@ window.VELORA_PRODUCTS = [
         hex: "#CFCFCF",
 
         images: [ "images/products/Grey.PNG",
+        images: [ "images/products/Grey-Model.PNG",
       
         ]
       },
@@ -94,7 +96,7 @@ window.VELORA_PRODUCTS = [
 
         images: [
           "images/products/Maroon.PNG",
-          
+          "images/products/Maroon-Model.PNG",
         ]
       },
                 {
@@ -104,6 +106,7 @@ window.VELORA_PRODUCTS = [
         // Add as many images as you like.
         images: [
           "images/products/Midnight Blue.PNG",
+          "images/products/Midnight-Blue-Model.PNG",
         
         ]
       },
@@ -114,6 +117,7 @@ window.VELORA_PRODUCTS = [
         // Add as many images as you like.
         images: [
           "images/products/Navy.PNG",
+          "images/products/Navy-Model.PNG",
         
         ]
       },
@@ -124,6 +128,7 @@ window.VELORA_PRODUCTS = [
         // Add as many images as you like.
         images: [
           "images/products/Red.PNG",
+          "images/products/Red-Model.PNG",
         
         ]
       },
@@ -134,6 +139,7 @@ window.VELORA_PRODUCTS = [
         // Add as many images as you like.
         images: [
           "images/products/White.PNG",
+          "images/products/White-Model.PNG",
         
         ]
       },
@@ -144,6 +150,7 @@ window.VELORA_PRODUCTS = [
         // Add as many images as you like.
         images: [
           "images/products/Sand.PNG",
+          "images/products/Sand-Model.PNG",
         
         ]
       },
