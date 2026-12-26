@@ -1,0 +1,93 @@
+# VELORA CLOTHING WEBSITE — SIMPLE EDITING GUIDE
+
+You do NOT need to write website code for normal product updates.
+
+## The only file you normally edit: `products.js`
+
+Open `products.js` with a plain text editor:
+- Windows: Notepad
+- Mac: TextEdit (choose Format > Make Plain Text)
+- Or use the free Visual Studio Code editor if you prefer.
+
+Each product is one block. The fields mean:
+
+- `name`: the product name shown on the website.
+- `category`: use exactly `Hoodies`, `T-shirts`, `Tracksuits`, or `Other`.
+- `price`: enter a number, e.g. `42.99`. If you do not want to show a price, leave it as `null`.
+- `description`: a short product description.
+- `image`: the path to the product photo.
+- `tag`: small label such as `NEW ARRIVAL`, `BESTSELLER`, or `CORE PIECE`.
+- `availability`: use `Available`, `Limited availability`, `Sold out`, or `Coming soon`.
+- `colours`: each colour has a name and a hex colour code.
+- `sizes`: the sizes customers can select.
+
+## How to change a product photo
+
+1. Put your photo in the folder `images/products`.
+2. Give it a simple filename, e.g. `black-hoodie.jpg`.
+3. In `products.js`, change the image line to:
+   `image: "images/products/black-hoodie.jpg",`
+4. Save the file.
+
+Use JPG, PNG or WebP images. Keep filenames simple (no unusual symbols). Ideally use portrait product photos with similar framing.
+
+## How to change a price
+
+Find the product in `products.js` and change:
+`price: null,`
+to something like:
+`price: 42.99,`
+
+The site will show the price in pounds. If left as `null`, it says "Price on request".
+
+## How to change colours
+
+In the product's `colours` list, change the colour name and hex value. Example:
+`{ name: "Navy", hex: "#17243b" }`
+
+To find a hex colour, use a colour picker website or ask us to provide one. The colour circles are visual selectors; product photos should also show the actual colour accurately.
+
+## How to change sizes
+
+Edit the sizes list, for example:
+`sizes: ["S", "M", "L", "XL"]`
+
+## How to add a new product
+
+1. Copy one complete product block in `products.js`.
+2. Paste it before the final `];`
+3. Give it a new unique `id` using lowercase letters and hyphens, e.g. `zip-hoodie`.
+4. Change the name, category, price, description, image, tag, availability, colours and sizes.
+5. Save. The product will appear automatically.
+
+Be careful with commas and quotation marks. Keep the comma after each product block except the last one.
+
+## How to mark something sold out
+
+Change the product's availability to:
+`availability: "Sold out",`
+
+## Your contact details
+
+The contact form is already set to:
+`veloraclothing.admin@gmail.com`
+
+The Instagram link is already set to:
+`https://www.instagram.com/wearvelora.co.uk/`
+
+Product enquiry selections automatically add the chosen product, colour and size to the message. The form opens the visitor's email app; it does not silently send mail.
+
+## Important before the site goes live
+
+The current product entries are examples. Replace the names, descriptions, prices, colours, sizes and sample image paths with your real stock. The size chart currently asks customers to contact you; add actual measurements when you have them. Add genuine customer reviews only with permission.
+
+The site is a static website. To make changes live, edit the files and upload the updated files to your hosting provider. The domain `wearvelora.co.uk` must be connected to that hosting provider. The exact DNS settings depend on the host, so use the host's instructions rather than guessing.
+
+## What not to edit
+
+For normal product updates, leave these files alone:
+- `index.html`
+- `styles.css`
+- `script.js`
+
+Edit `products.js` and add photos in `images/products`.
