@@ -1,0 +1,1 @@
+Put your product photos in this folder. Then enter each photo's path in products.js, for example: images/products/black-hoodie-front.jpg
