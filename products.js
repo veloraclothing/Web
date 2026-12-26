@@ -19,10 +19,10 @@
 */
 window.VELORA_PRODUCTS = [
   {
-    id: "essential-hoodie",
-    name: "The Essential Hoodie",
-    category: "Hoodies",
-    price: null,
+    id: "core-tee",
+    name: "Velora Core Tee",
+    category: "T-Shirts",
+    price: 17.99,
     description: "Add your hoodie description here. Include fabric, fit and care details.",
     image: "images/products/ADD-YOUR-HOODIE-PHOTO.jpg",
     tag: "CORE PIECE",
