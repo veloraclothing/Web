@@ -11,18 +11,13 @@ const grid = document.getElementById("productGrid");
 const modal = document.getElementById("productModal");
 const modalImage = document.getElementById("modalImage");
 
-// Create the photo gallery automatically.
+// Create a clean product gallery.
 let gallery = document.getElementById("modalGallery");
 
 if (modalImage && !gallery) {
     gallery = document.createElement("div");
     gallery.id = "modalGallery";
-
-    gallery.style.display = "flex";
-    gallery.style.flexWrap = "wrap";
-    gallery.style.gap = "10px";
-    gallery.style.marginTop = "12px";
-    gallery.style.overflowX = "auto";
+    gallery.className = "velora-gallery";
 
     modalImage.insertAdjacentElement("afterend", gallery);
 }
@@ -33,6 +28,7 @@ function money(price) {
         : "£" + Number(price).toFixed(2);
 }
 
+// Get photographs for the selected colour.
 function getColourImages() {
     if (!activeProduct || !selectedColor) return [];
 
@@ -47,6 +43,7 @@ function getColourImages() {
     return [activeProduct.image];
 }
 
+// Update the main product photograph.
 function updateProductImage() {
     if (!activeProduct || !selectedColor || !modalImage) return;
 
@@ -66,33 +63,26 @@ function updateProductImage() {
     renderImageGallery();
 }
 
+// Display neat, consistent photo thumbnails.
 function renderImageGallery() {
     if (!gallery) return;
 
     const images = getColourImages();
 
+    gallery.className = "velora-gallery";
+
     gallery.innerHTML = images.map((image, index) => `
         <button
             type="button"
-            class="velora-gallery-thumb"
+            class="velora-gallery-thumb ${selectedImageIndex === index ? "active" : ""}"
             data-image-index="${index}"
             aria-label="View product photo ${index + 1}"
-            aria-pressed="${selectedImageIndex === index}"
-            style="
-                width: 65px;
-                height: 80px;
-                padding: 0;
-                overflow: hidden;
-                cursor: pointer;
-                border: 2px solid ${selectedImageIndex === index ? "#222" : "#ddd"};
-                background: #eee;
-                flex-shrink: 0;
-            ">
+            aria-pressed="${selectedImageIndex === index}">
+
             <img
                 src="${image}"
                 alt="Product photo ${index + 1}"
-                style="width:100%;height:100%;object-fit:cover;"
-                onerror="this.style.display='none'">
+                onerror="this.style.opacity='0.3'">
         </button>
     `).join("");
 
@@ -104,6 +94,7 @@ function renderImageGallery() {
     });
 }
 
+// Render product cards.
 function renderProducts(filter = "All") {
     const shown = products.filter(
         p => filter === "All" || p.category === filter
@@ -161,6 +152,7 @@ function renderProducts(filter = "All") {
     });
 }
 
+// Open product pop-up.
 function openProduct(id) {
     activeProduct = products.find(p => p.id === id);
 
@@ -198,6 +190,7 @@ function openProduct(id) {
     document.body.style.overflow = "hidden";
 }
 
+// Render colour and size options.
 function renderModalOptions() {
     document.getElementById("modalSwatches").innerHTML =
         (activeProduct.colours || []).map((c, i) => `
@@ -224,7 +217,7 @@ function renderModalOptions() {
             </button>
         `).join("");
 
-    // Colour selection.
+    // Change colour and its photographs.
     document.querySelectorAll("#modalSwatches .swatch").forEach(button => {
         button.addEventListener("click", () => {
             selectedColor =
@@ -237,7 +230,7 @@ function renderModalOptions() {
         });
     });
 
-    // Size selection.
+    // Select size.
     document.querySelectorAll("#modalSizes .size-choice").forEach(button => {
         button.addEventListener("click", () => {
             selectedSize = button.dataset.size;
@@ -246,6 +239,7 @@ function renderModalOptions() {
     });
 }
 
+// Close product pop-up.
 function closeModal() {
     modal.classList.remove("open");
     modal.setAttribute("aria-hidden", "true");
