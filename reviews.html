@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VELORA — Review moderation</title><link rel="stylesheet" href="../styles.css"></head>
+<body class="admin-body"><main class="admin-wrap">
+<a href="../index.html" class="text-link">← Back to VELORA website</a>
+<p class="eyebrow">PRIVATE ADMIN AREA</p><h1>Review moderation.</h1>
+<p>Sign in with your review admin token to view submissions. Approve genuine reviews to publish them, or reject submissions you do not want displayed.</p>
+<section class="admin-panel"><label for="adminToken"><strong>Admin token</strong></label><input id="adminToken" type="password" autocomplete="current-password" placeholder="Enter REVIEW_ADMIN_TOKEN"><button id="loadReviews" class="button button-dark">Load pending reviews ↗</button><p id="adminStatus" class="admin-status" aria-live="polite">Your token is used only for requests from this page and is not saved.</p></section>
+<section id="pendingReviews" class="admin-panel"><p>Pending reviews will appear here.</p></section>
+</main>
+<script>
+const tokenInput=document.getElementById("adminToken"),statusEl=document.getElementById("adminStatus"),list=document.getElementById("pendingReviews");
+function safe(value){return String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+async function load(){const token=tokenInput.value.trim();if(!token){statusEl.textContent="Enter your admin token first.";return;}statusEl.textContent="Loading…";try{const r=await fetch("../api/moderate",{headers:{Authorization:"Bearer "+token}});const d=await r.json();if(!r.ok)throw Error(d.error||"Unable to load.");list.innerHTML=d.reviews.length?d.reviews.map(x=>`<article class="admin-review"><strong>${safe(x.name)} · ${"★".repeat(Number(x.rating))}</strong><small> ${safe(x.product_name||"General review")} · ${safe(x.created_at)}</small><p>${safe(x.review)}</p><div class="admin-actions"><button data-id="${safe(x.id)}" data-action="approve">Approve & publish</button><button class="reject" data-id="${safe(x.id)}" data-action="reject">Reject</button></div></article>`).join(""):"<p>No pending reviews.</p>";statusEl.textContent=`${d.reviews.length} pending review(s).`;}catch(e){statusEl.textContent=e.message;}}
+document.getElementById("loadReviews").addEventListener("click",load);
+list.addEventListener("click",async e=>{const b=e.target.closest("button[data-action]");if(!b)return;try{const r=await fetch("../api/moderate",{method:"POST",headers:{"Content-Type":"application/json",Authorization:"Bearer "+tokenInput.value.trim()},body:JSON.stringify({id:b.dataset.id,action:b.dataset.action})});const d=await r.json();if(!r.ok)throw Error(d.error||"Action failed.");statusEl.textContent=b.dataset.action==="approve"?"Review approved and published.":"Review rejected.";await load();}catch(err){statusEl.textContent=err.message;}});
+</script></body></html>
