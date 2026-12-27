@@ -5,537 +5,114 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Velora Clothing — Everyday, Elevated. Discover considered everyday clothing.">
   <meta name="theme-color" content="#f2efe9">
+  <meta property="og:title" content="VELORA Clothing — Everyday, Elevated.">
+  <meta property="og:description" content="Considered everyday clothing. Discover the VELORA collection.">
+  <meta property="og:url" content="https://wearvelora.co.uk/">
   <title>Velora Clothing — Everyday, Elevated.</title>
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
   <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-
-  <div class="announcement">
-    USE CODE "VELORA" FOR 10% OFF — EVERYDAY, ELEVATED.
-  </div>
-
+  <div class="announcement">THE VELORA EDIT — EVERYDAY, ELEVATED.</div>
   <header class="site-header">
-    <a class="wordmark" href="#home" aria-label="Velora Clothing home">
-      <img src="images/velora-logo.png" alt="Velora Clothing logo">
-    </a>
-
-    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
-      ☰
-    </button>
-
+    <a class="wordmark" href="#home" aria-label="Velora Clothing home"><img src="images/velora-logo.png" alt="Velora Clothing logo"></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
     <nav class="main-nav" id="mainNav">
-      <a href="#collection">Collection</a>
-      <a href="#lookbook">Lookbook</a>
-      <a href="#about">Our story</a>
-      <a href="#size-guide">Size guide</a>
-      <a href="#faqs">FAQs</a>
-      <a href="#contact" class="nav-contact">Get in touch <span>↗</span></a>
+      <a href="#collection">Collection</a><a href="#lookbook">Lookbook</a><a href="#about">Our story</a>
+      <a href="#size-guide">Size guide</a><a href="#reviews">Reviews</a><a href="#policies">Policies</a><a href="#social">Social</a><a href="#faqs">FAQs</a><a href="#contact" class="nav-contact">Get in touch <span>↗</span></a>
     </nav>
   </header>
-
   <main>
-
-    <!-- HERO -->
     <section class="hero" id="home">
-
       <div class="hero-copy">
         <p class="eyebrow">INTRODUCING VELORA</p>
-
         <h1>Everyday,<br><em>elevated.</em></h1>
-
-        <p class="hero-description">
-          Elevate your everyday with thoughtfully designed essentials.
-          Discover refined fits, timeless tones and effortless style,
-          created to bring confidence and simplicity to every look.
-        </p>
-
-        <a class="button button-dark" href="#collection">
-          Explore the collection <span>↗</span>
-        </a>
-
-        <p class="hero-note">
-          INDEPENDENT CLOTHING LABEL · VELORA CLOTHING
-        </p>
+        <p class="hero-description">Considered essentials. Clean silhouettes. A little more intention in what you wear.</p>
+        <a class="button button-dark" href="#collection">Explore the collection <span>↗</span></a>
+        <p class="hero-note">INDEPENDENT CLOTHING LABEL · VELORA CLOTHING</p>
       </div>
-
-      <div class="hero-image" role="img" aria-label="Minimal fashion editorial">
-        <div class="hero-image-caption">
-          <span>THE VELORA UNIFORM</span>
-          <span>01 / 04</span>
-        </div>
-      </div>
-
-      <div class="hero-side-note">
-        MADE FOR THE EVERYDAY&nbsp; — &nbsp;MADE TO BE YOURS
-      </div>
-
+      <div class="hero-image" role="img" aria-label="Minimal fashion editorial"><div class="hero-image-caption"><span>THE VELORA UNIFORM</span><span>01 / 04</span></div></div>
+      <div class="hero-side-note">MADE FOR THE EVERYDAY&nbsp; — &nbsp;MADE TO BE YOURS</div>
     </section>
+    <section class="intro-strip"><span>LESS NOISE.</span><span>MORE INTENTION.</span><span>VELORA CLOTHING.</span></section>
 
-    <section class="intro-strip">
-      <span>LESS NOISE.</span>
-      <span>MORE INTENTION.</span>
-      <span>VELORA CLOTHING.</span>
-    </section>
-
-    <!-- COLLECTION -->
     <section class="section collection-section" id="collection">
-
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">THE LINE-UP</p>
-          <h2>Find your <em>everyday.</em></h2>
-        </div>
-
-        <p class="section-aside">
-          A considered selection of everyday pieces.<br>
-          Explore the collection and find your fit.
-        </p>
-      </div>
-
-      <!-- PRODUCT FILTERS -->
+      <div class="section-heading"><div><p class="eyebrow">THE LINE-UP</p><h2>Find your <em>everyday.</em></h2></div><p class="section-aside">A considered selection of everyday pieces.<br>Explore the collection and find your fit.</p></div>
       <div class="filters" role="group" aria-label="Filter products">
-
-        <button class="filter active" data-filter="All">
-          All pieces
-        </button>
-
-        <button class="filter" data-filter="Hoodies">
-          Hoodies
-        </button>
-
-        <button class="filter" data-filter="T-Shirts">
-          T-shirts
-        </button>
-
-        <button class="filter" data-filter="Tracksuits">
-          Tracksuits
-        </button>
-
-        <button class="filter" data-filter="Other">
-          Other
-        </button>
-
+        <button class="filter active" data-filter="All">All pieces</button><button class="filter" data-filter="Hoodies">Hoodies</button><button class="filter" data-filter="T-shirts">T-shirts</button><button class="filter" data-filter="Tracksuits">Tracksuits</button><button class="filter" data-filter="Other">Other</button>
       </div>
-
-      <!-- PRODUCTS LOAD HERE -->
       <div class="product-grid" id="productGrid"></div>
-
-      <p class="catalogue-note">
-        Select a product to view its colours, sizes and details.
-        Contact us to enquire — there is no online checkout.
-      </p>
-
+      <p class="catalogue-note">Select a product to view its colours, sizes and details. Contact us to enquire — there is no online checkout.</p>
     </section>
 
-    <!-- UPCOMING COLLECTION -->
-    <section class="drop-banner">
+    <section class="drop-banner"><div class="drop-copy"><p class="eyebrow light">THE NEXT CHAPTER</p><h2>Something new<br>is <em>on the way.</em></h2><p>Keep an eye out for the next Velora release. Follow along for collection previews and announcements.</p><a class="button button-light" href="#contact">Ask about upcoming drops <span>↗</span></a></div><div class="drop-image" role="img" aria-label="Neutral-toned fashion editorial"></div></section>
 
-      <div class="drop-copy">
-        <p class="eyebrow light">THE NEXT CHAPTER</p>
-
-        <h2>
-          Something new<br>
-          is <em>on the way.</em>
-        </h2>
-
-        <p>
-          Keep an eye out for the next Velora release.
-          Follow along for collection previews and announcements.
-        </p>
-
-        <a class="button button-light" href="#contact">
-          Ask about upcoming drops <span>↗</span>
-        </a>
-      </div>
-
-      <div class="drop-image" role="img" aria-label="Neutral-toned fashion editorial"></div>
-
+    <section class="section lookbook-section" id="lookbook"><div class="section-heading"><div><p class="eyebrow">A CLOSER LOOK</p><h2>The <em>lookbook.</em></h2></div><p class="section-aside">The pieces. The details. The feeling.<br>See Velora in its element.</p></div>
+      <div class="lookbook-grid"><div class="lookbook-tile lookbook-one"><span>01 — THE EVERYDAY EDIT</span></div><div class="lookbook-tile lookbook-two"><span>02 — QUIET CONFIDENCE</span></div><div class="lookbook-tile lookbook-three"><span>03 — OFF-DUTY</span></div></div>
+      <p class="catalogue-note">Replace the sample campaign imagery with your own brand photography when ready.</p>
     </section>
 
-    <!-- LOOKBOOK -->
-    <section class="section lookbook-section" id="lookbook">
+    <section class="about-section" id="about"><div class="about-mark">VC.</div><div class="about-copy"><p class="eyebrow light">A NOTE FROM VELORA</p><h2>Good style.<br><em>No noise.</em></h2><p>VELORA is an independent clothing label built around a simple idea: everyday clothing should feel considered. We focus on clean silhouettes, versatile pieces and understated details that make getting dressed feel effortless.</p><p>Our philosophy is captured in three words: Everyday, Elevated. We believe personal style does not need to be complicated. It is about finding pieces you feel comfortable in, returning to them often and making them your own.</p><p>As the brand grows, we are committed to being thoughtful about the products we introduce and clear about the way we work. Thank you for being part of the beginning of VELORA.</p><a class="text-link light-link" href="#contact">Get to know us <span>↗</span></a></div></section>
 
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">A CLOSER LOOK</p>
-          <h2>The <em>lookbook.</em></h2>
-        </div>
-
-        <p class="section-aside">
-          The pieces. The details. The feeling.<br>
-          See Velora in its element.
-        </p>
-      </div>
-
-      <div class="lookbook-grid">
-        <div class="lookbook-tile lookbook-one">
-          <span>01 — THE EVERYDAY EDIT</span>
-        </div>
-
-        <div class="lookbook-tile lookbook-two">
-          <span>02 — QUIET CONFIDENCE</span>
-        </div>
-
-        <div class="lookbook-tile lookbook-three">
-          <span>03 — OFF-DUTY</span>
-        </div>
-      </div>
-
-      <p class="catalogue-note">
-        Replace the sample campaign imagery with your own brand photography when ready.
-      </p>
-
+    <section class="section size-section" id="size-guide"><div class="section-heading"><div><p class="eyebrow">THE RIGHT FIT</p><h2>Your size, <em>your way.</em></h2></div><p class="section-aside">Check the product notes and ask us if you need help choosing.</p></div>
+      <div class="size-content"><div class="size-intro"><h3>How to choose your fit.</h3><p>Use the size options shown on each product page as a guide. Fit can vary between styles, so check the individual product description before enquiring. If you prefer a closer fit, start with your usual size; for a more relaxed look, ask us whether sizing up is suitable for that particular piece.</p><p class="small-note">We are confirming garment measurements for each style. Until the measurements are published, please contact us and we will help you choose before you place an order.</p></div>
+      <div class="size-table-wrap"><div class="size-table-message"><strong>Measurements coming per product.</strong><p>We don't want to publish guessed measurements. The exact chest, length and fit details will be added to each product once confirmed. Ask us for measurements before ordering and we'll help you find your fit.</p><a class="text-link" href="#contact">Ask about sizing ↗</a></div></div></div>
     </section>
 
-    <!-- ABOUT -->
-    <section class="about-section" id="about">
-
-      <div class="about-mark">VC.</div>
-
-      <div class="about-copy">
-        <p class="eyebrow light">A NOTE FROM VELORA</p>
-
-        <h2>
-          Good style.<br>
-          <em>No noise.</em>
-        </h2>
-
-        <p>
-          Velora is built around the pieces you reach for again and again.
-          Clean design, considered details and an uncomplicated approach
-          to getting dressed.
-        </p>
-
-        <p>
-          This is the beginning of our story.
-          We look forward to sharing more of the people, purpose and process behind Velora.
-        </p>
-
-        <a class="text-link light-link" href="#contact">
-          Get to know us <span>↗</span>
-        </a>
+    <section class="reviews-section" id="reviews">
+      <div class="section-heading"><div><p class="eyebrow light">KIND WORDS</p><h2>Worn by you, <em>reviewed by you.</em></h2></div><p class="section-aside light-aside">Honest feedback from the VELORA community.</p></div>
+      <div class="review-summary"><div><strong id="reviewAverage">—</strong><span id="reviewCount">No published reviews yet</span></div><div class="review-stars" aria-label="Customer rating">★★★★★</div></div>
+      <div class="review-list" id="reviewList" aria-live="polite"><p class="review-empty">Be the first to share your VELORA experience.</p></div>
+      <div class="review-form-wrap"><div><p class="eyebrow light">SHARE YOUR EXPERIENCE</p><h3>Leave a <em>review.</em></h3><p class="review-form-intro">Tell us what you think. Reviews are checked by our team before they appear publicly.</p></div>
+        <form id="reviewForm" class="review-form">
+          <div class="form-row"><label for="reviewName">Your name</label><input id="reviewName" name="name" maxlength="60" required placeholder="Name"></div>
+          <div class="form-row"><label for="reviewProduct">Product (optional)</label><select id="reviewProduct" name="product"><option value="">General VELORA experience</option></select></div>
+          <div class="form-row"><label>Your rating</label><div class="rating-picker" role="radiogroup" aria-label="Choose a star rating"><button type="button" class="rating-star" data-rating="1" aria-label="1 star">★</button><button type="button" class="rating-star" data-rating="2" aria-label="2 stars">★</button><button type="button" class="rating-star" data-rating="3" aria-label="3 stars">★</button><button type="button" class="rating-star" data-rating="4" aria-label="4 stars">★</button><button type="button" class="rating-star" data-rating="5" aria-label="5 stars">★</button></div><input type="hidden" id="reviewRating" name="rating" value="5"></div>
+          <div class="form-row"><label for="reviewText">Your review</label><textarea id="reviewText" name="review" rows="4" maxlength="1000" required placeholder="Share your experience..."></textarea></div>
+          <label class="review-consent"><input type="checkbox" required> I confirm this is my honest experience and agree that VELORA may publish my review if approved.</label>
+          <button class="button button-light form-submit" type="submit">Submit review <span>↗</span></button><p class="form-status" id="reviewStatus" aria-live="polite">Your review will be checked before publication. Please don't include private information.</p>
+        </form>
       </div>
-
+    </section>
+    <section class="section policies-section" id="policies">
+      <div class="section-heading"><div><p class="eyebrow">THE IMPORTANT DETAILS</p><h2>Clear from <em>the start.</em></h2></div><p class="section-aside">Our current ordering and customer information.</p></div>
+      <div class="policy-grid">
+        <article class="policy-card"><span class="policy-number">01 / DELIVERY</span><h3>Shipping information</h3><p>Delivery options, destinations, costs and estimated timeframes are confirmed with you before payment. Dispatch timing can depend on the item and its made-to-order status.</p><a href="#contact" class="text-link">Ask about delivery ↗</a></article>
+        <article class="policy-card"><span class="policy-number">02 / RETURNS</span><h3>Returns & refunds</h3><p>If something is wrong with your order, contact us as soon as possible with your order details and photographs where relevant. Your statutory consumer rights are not affected by any VELORA policy. We will confirm the applicable return and refund process before your order is finalised.</p><a href="#contact" class="text-link">Contact us about a return ↗</a></article>
+        <article class="policy-card"><span class="policy-number">03 / PRODUCTION</span><h3>Made to order</h3><p>VELORA orders are handled by enquiry. We confirm product availability, selected colour and size, total price, production or dispatch estimate and payment instructions with you before you commit. Production starts only after the order details and payment arrangements are agreed.</p><a href="#contact" class="text-link">Enquire about an order ↗</a></article>
+      </div>
+      <p class="policy-disclaimer">We are finalising exact delivery charges, destinations, production estimates and detailed returns procedures. Please contact us for the terms that apply to your order before making payment. Nothing here limits your legal rights.</p>
+    </section>
+    <section class="section social-section" id="social">
+      <div class="section-heading"><div><p class="eyebrow">FOLLOW THE EVERYDAY</p><h2>VELORA, <em>in the wild.</em></h2></div><p class="section-aside">Follow our channels for new pieces, updates and brand content.</p></div>
+      <div class="social-gallery">
+        <a class="social-tile social-one" href="https://www.instagram.com/wearvelora.co.uk/" target="_blank" rel="noopener"><span>INSTAGRAM ↗</span></a>
+        <a class="social-tile social-two" href="https://www.instagram.com/wearvelora.co.uk/" target="_blank" rel="noopener"><span>THE VELORA EDIT</span></a>
+        <a class="social-tile social-three" href="https://www.facebook.com/wearvelora.co.uk" target="_blank" rel="noopener"><span>FACEBOOK ↗</span></a>
+        <a class="social-tile social-four" href="https://www.instagram.com/wearvelora.co.uk/" target="_blank" rel="noopener"><span>EVERYDAY, ELEVATED.</span></a>
+      </div>
+      <div class="social-actions"><a class="button button-dark" href="https://www.instagram.com/wearvelora.co.uk/" target="_blank" rel="noopener">Follow on Instagram ↗</a><a class="button button-dark" href="https://www.facebook.com/wearvelora.co.uk" target="_blank" rel="noopener">Follow on Facebook ↗</a></div>
+      <p class="catalogue-note">This gallery uses the site's current campaign imagery as a visual placeholder, not a live social feed. Connect an approved feed or replace these tiles with your own posts when ready.</p>
     </section>
 
-    <!-- SIZE GUIDE -->
-    <section class="section size-section" id="size-guide">
-
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">THE RIGHT FIT</p>
-          <h2>Your size, <em>your way.</em></h2>
-        </div>
-
-        <p class="section-aside">
-          Check the product notes and ask us if you need help choosing.
-        </p>
-      </div>
-
-      <div class="size-content">
-
-        <div class="size-intro">
-          <h3>How to choose your fit.</h3>
-
-          <p>
-            For a closer fit, consider your usual size.
-            For a more relaxed or oversized look, you may prefer to size up.
-            Product-specific measurements will be added as each item is confirmed.
-          </p>
-
-          <p class="small-note">
-            Please contact us if you are unsure about sizing.
-          </p>
-        </div>
-
-        <div class="size-table-wrap">
-          <table class="size-table">
-
-            <thead>
-              <tr>
-                <th>Size</th>
-                <th>Chest</th>
-                <th>Length</th>
-              </tr>
-            </thead>
-
-            <tbody>
-              <tr><td>XS</td><td>Contact us</td><td>Contact us</td></tr>
-              <tr><td>S</td><td>Contact us</td><td>Contact us</td></tr>
-              <tr><td>M</td><td>Contact us</td><td>Contact us</td></tr>
-              <tr><td>L</td><td>Contact us</td><td>Contact us</td></tr>
-              <tr><td>XL</td><td>Contact us</td><td>Contact us</td></tr>
-              <tr><td>XXL</td><td>Contact us</td><td>Contact us</td></tr>
-            </tbody>
-
-          </table>
-
-          <p class="table-footnote">
-            Measurements will be updated with confirmed garment specifications.
-          </p>
-        </div>
-
-      </div>
-
-    </section>
-
-    <!-- REVIEWS -->
-    <section class="reviews-section">
-
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow light">KIND WORDS</p>
-          <h2>Community, <em>coming soon.</em></h2>
-        </div>
-
-        <p class="section-aside light-aside">
-          Real experiences from the people<br>
-          who wear Velora.
-        </p>
-      </div>
-
-      <div class="review-placeholder">
-        <span class="quote-mark">“</span>
-
-        <p>
-          Customer reviews will appear here as the Velora community grows.
-        </p>
-
-        <span class="review-label">
-          YOUR WORDS. YOUR VELORA.
-        </span>
-      </div>
-
-      <p class="small-note light-note">
-        Only genuine customer reviews will be published, with permission.
-      </p>
-
-    </section>
-
-    <!-- FAQ -->
-    <section class="section faq-section" id="faqs">
-
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">GOOD TO KNOW</p>
-          <h2>A few <em>answers.</em></h2>
-        </div>
-
-        <p class="section-aside">
-          Can't find what you're looking for?<br>
-          Send us a message.
-        </p>
-      </div>
-
+    <section class="section faq-section" id="faqs"><div class="section-heading"><div><p class="eyebrow">GOOD TO KNOW</p><h2>A few <em>answers.</em></h2></div><p class="section-aside">Can't find what you're looking for?<br>Send us a message.</p></div>
       <div class="faq-list">
-
-        <details>
-          <summary>How do I enquire about a product? <span>＋</span></summary>
-          <p>
-            Open the product, choose your preferred colour and size,
-            then use the enquiry form. Your selection will be included in your message.
-          </p>
-        </details>
-
-        <details>
-          <summary>Can I buy directly through the website? <span>＋</span></summary>
-          <p>
-            Not at the moment. Velora enquiries are handled directly through our contact form.
-            There is no online checkout or payment facility.
-          </p>
-        </details>
-
-        <details>
-          <summary>How do I know which size to choose? <span>＋</span></summary>
-          <p>
-            Check the size guide and individual product notes.
-            Contact us if you need help choosing.
-          </p>
-        </details>
-
-        <details>
-          <summary>How can I hear about new drops? <span>＋</span></summary>
-          <p>
-            Follow Velora on Instagram and check the New Arrivals section for collection announcements.
-          </p>
-        </details>
-
-        <details>
-          <summary>Which colours are available? <span>＋</span></summary>
-          <p>
-            Available colours are shown on each product.
-            Please enquire to confirm current availability.
-          </p>
-        </details>
-
+        <details><summary>How do I enquire about a product? <span>＋</span></summary><p>Open the product, choose your preferred colour and size, then use the enquiry form. Your selection will be included in your message.</p></details>
+        <details><summary>Can I buy directly through the website? <span>＋</span></summary><p>Not at the moment. Velora enquiries are handled directly through our contact form. There is no online checkout or payment facility.</p></details>
+        <details><summary>How do I know which size to choose? <span>＋</span></summary><p>Check the size guide and individual product notes. Contact us if you need help choosing.</p></details>
+        <details><summary>How can I hear about new drops? <span>＋</span></summary><p>Follow Velora on Instagram and check the New Arrivals section for collection announcements.</p></details>
+        <details><summary>Which colours are available? <span>＋</span></summary><p>Available colours are shown on each product. Please enquire to confirm current availability.</p></details>
       </div>
-
     </section>
 
-    <!-- CONTACT -->
-    <section class="contact-section" id="contact">
-
-      <div class="contact-copy">
-        <p class="eyebrow light">LET'S TALK</p>
-
-        <h2>
-          Your next<br>
-          <em>favourite piece.</em>
-        </h2>
-
-        <p>
-          Have a question about a product, sizing or an upcoming drop?
-          Send us an enquiry and we'll be in touch.
-        </p>
-
-        <p class="contact-small">
-          No checkout. No pressure. Just a conversation.
-        </p>
-
-        <a class="instagram-link"
-           href="https://www.instagram.com/wearvelora.co.uk/"
-           target="_blank"
-           rel="noopener">
-          FOLLOW @WEARVELORA.CO.UK ↗
-        </a>
-      </div>
-
-      <form class="contact-form" id="contactForm">
-
-        <div class="form-row">
-          <label for="name">Your name</label>
-          <input id="name" name="name" required placeholder="Name">
-        </div>
-
-        <div class="form-row">
-          <label for="email">Email address</label>
-          <input id="email" name="email" type="email" required placeholder="you@example.com">
-        </div>
-
-        <div class="form-row">
-          <label for="subject">What is this about?</label>
-
-          <select id="subject" name="subject">
-            <option>Product enquiry</option>
-            <option>Sizing question</option>
-            <option>Upcoming collection</option>
-            <option>General question</option>
-          </select>
-        </div>
-
-        <div class="form-row">
-          <label for="message">Your message</label>
-
-          <textarea id="message" name="message" rows="4" required
-            placeholder="Tell us what you're looking for..."></textarea>
-        </div>
-
-        <button class="button button-light form-submit" type="submit">
-          Prepare enquiry <span>↗</span>
-        </button>
-
-        <p class="form-status" id="formStatus" aria-live="polite">
-          Your email app will open with your enquiry ready to send.
-        </p>
-
-      </form>
-
+    <section class="contact-section" id="contact"><div class="contact-copy"><p class="eyebrow light">LET'S TALK</p><h2>Your next<br><em>favourite piece.</em></h2><p>Have a question about a product, sizing or an upcoming drop? Send us an enquiry and we'll be in touch.</p><p class="contact-small">No checkout. No pressure. Just a conversation.</p><a class="instagram-link" href="https://www.instagram.com/wearvelora.co.uk/" target="_blank" rel="noopener">FOLLOW ON INSTAGRAM ↗</a><a class="instagram-link" href="https://www.facebook.com/wearvelora.co.uk" target="_blank" rel="noopener">FOLLOW ON FACEBOOK ↗</a></div>
+      <form class="contact-form" id="contactForm"><div class="form-row"><label for="name">Your name</label><input id="name" name="name" required placeholder="Name"></div><div class="form-row"><label for="email">Email address</label><input id="email" name="email" type="email" required placeholder="you@example.com"></div><div class="form-row"><label for="subject">What is this about?</label><select id="subject" name="subject"><option>Product enquiry</option><option>Sizing question</option><option>Upcoming collection</option><option>General question</option></select></div><div class="form-row"><label for="message">Your message</label><textarea id="message" name="message" rows="4" required placeholder="Tell us what you're looking for..."></textarea></div><button class="button button-light form-submit" type="submit">Prepare enquiry <span>↗</span></button><p class="form-status" id="formStatus" aria-live="polite">Your email app will open with your enquiry ready to send.</p></form>
     </section>
-
   </main>
+  <footer class="site-footer"><div class="footer-top"><a class="footer-logo" href="#home"><img src="images/velora-logo.png" alt="Velora Clothing"></a><p>EVERYDAY, ELEVATED.</p><a class="back-top" href="#home">BACK TO TOP ↑</a></div><div class="footer-bottom"><span>© <span id="year"></span> VELORA CLOTHING</span><span>WEARVELORA.CO.UK</span><a href="https://www.instagram.com/wearvelora.co.uk/" target="_blank" rel="noopener">INSTAGRAM ↗</a><a href="https://www.facebook.com/wearvelora.co.uk" target="_blank" rel="noopener">FACEBOOK ↗</a><a href="#policies">POLICIES ↗</a><a href="mailto:veloraclothing.admin@gmail.com">EMAIL ↗</a></div></footer>
 
-  <!-- FOOTER -->
-  <footer class="site-footer">
-
-    <div class="footer-top">
-
-      <a class="footer-logo" href="#home">
-        <img src="images/velora-logo.png" alt="Velora Clothing">
-      </a>
-
-      <p>EVERYDAY, ELEVATED.</p>
-
-      <a class="back-top" href="#home">
-        BACK TO TOP ↑
-      </a>
-
-    </div>
-
-    <div class="footer-bottom">
-      <span>© <span id="year"></span> VELORA CLOTHING</span>
-      <span>WEARVELORA.CO.UK</span>
-
-      <a href="https://www.instagram.com/wearvelora.co.uk/"
-         target="_blank" rel="noopener">
-        INSTAGRAM ↗
-      </a>
-
-      <a href="mailto:veloraclothing.admin@gmail.com">
-        EMAIL ↗
-      </a>
-    </div>
-
-  </footer>
-
-  <!-- PRODUCT POPUP -->
-  <div class="modal-backdrop" id="productModal" aria-hidden="true">
-
-    <div class="product-modal"
-         role="dialog"
-         aria-modal="true"
-         aria-labelledby="modalTitle">
-
-      <button class="modal-close" id="modalClose" aria-label="Close product details">
-        ×
-      </button>
-
-      <div class="modal-image" id="modalImage"></div>
-
-      <div class="modal-info">
-
-        <p class="eyebrow" id="modalCategory"></p>
-
-        <h2 id="modalTitle"></h2>
-
-        <p class="modal-price" id="modalPrice"></p>
-
-        <p class="modal-description" id="modalDescription"></p>
-
-        <p class="option-label">COLOUR</p>
-
-        <div class="swatches" id="modalSwatches"></div>
-
-        <p class="selected-colour" id="selectedColour"></p>
-
-        <p class="option-label">SIZE</p>
-
-        <div class="size-options" id="modalSizes"></div>
-
-        <p class="availability" id="modalAvailability"></p>
-
-        <button class="button button-dark modal-enquire" id="modalEnquire">
-          Enquire about this piece ↗
-        </button>
-
-        <p class="modal-footnote">
-          Enquiries only — no online payment.
-        </p>
-
-      </div>
-
-    </div>
-
-  </div>
-
-  <!-- LOAD PRODUCTS BEFORE SCRIPT -->
-  <script src="products.js"></script>
-  <script src="script.js"></script>
-
-</body>
-</html>
+  <div class="modal-backdrop" id="productModal" aria-hidden="true"><div class="product-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Close product details">×</button><div class="modal-image" id="modalImage"></div><div class="modal-info"><p class="eyebrow" id="modalCategory"></p><h2 id="modalTitle"></h2><p class="modal-price" id="modalPrice"></p><p class="modal-description" id="modalDescription"></p><p class="option-label">COLOUR</p><div class="swatches" id="modalSwatches"></div><p class="selected-colour" id="selectedColour"></p><p class="option-label">SIZE</p><div class="size-options" id="modalSizes"></div><p class="availability" id="modalAvailability"></p><button class="button button-dark modal-enquire" id="modalEnquire">Enquire about this piece ↗</button><p class="modal-footnote">Enquiries only — no online payment.</p></div></div></div>
+  <script src="products.js"></script><script src="script.js"></script>
+</body></html>

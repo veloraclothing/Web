@@ -9,3 +9,67 @@
 .modal-price{font:600 15px Manrope,sans-serif;margin:5px 0 12px}
 .instagram-link{display:inline-block;color:#191919;font-size:9px;letter-spacing:.14em;border-bottom:1px solid #62584c;padding-bottom:7px;margin-top:10px}
 @media(max-width:600px){.wordmark img{width:125px;height:48px}.footer-logo img{width:130px}}
+
+
+/* VELORA 2.0 — reviews, policies and social sections */
+.size-table-message{background:#e9e4db;padding:28px;max-width:620px}
+.size-table-message strong{font:600 17px Manrope,sans-serif}
+.size-table-message p{font-size:12px;line-height:1.8;color:#716b63;max-width:490px}
+.review-summary{display:flex;align-items:center;justify-content:space-between;padding:20px 0;border-top:1px solid #54524d;border-bottom:1px solid #54524d;margin:25px 0 12px}
+.review-summary>div:first-child{display:flex;align-items:baseline;gap:14px}
+.review-summary strong{font:500 36px Manrope,sans-serif}
+.review-summary span{font-size:10px;color:#bcb8b0}
+.review-stars,.review-card-stars{color:#c7ad86;letter-spacing:.12em}
+.review-list{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:25px 0 55px}
+.review-empty{grid-column:1/-1;text-align:center;padding:30px 15px;color:#c8c1b6;font:italic 18px Georgia,serif}
+.review-card{padding:22px;background:#353532;border:1px solid #514f49}
+.review-card-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.review-card-top time{font-size:9px;color:#aaa49a}
+.review-card>p{font-size:12px;line-height:1.8;color:#e5dfd5;white-space:pre-wrap;overflow-wrap:anywhere}
+.review-author{font-size:10px;font-weight:700;letter-spacing:.05em}
+.review-author span{font-weight:400;color:#bcb8b0}
+.review-form-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:12%;padding-top:45px;border-top:1px solid #54524d}
+.review-form-wrap h3{font:500 35px Manrope,sans-serif;margin:0}
+.review-form-wrap h3 em{font-family:Georgia,serif;font-weight:400}
+.review-form-intro{font-size:12px;line-height:1.8;color:#bcb8b0;max-width:300px}
+.review-form .form-row label{color:#eee8de}
+.review-form .form-row input,.review-form .form-row select,.review-form .form-row textarea{color:#fff;border-bottom-color:#69665e}
+.review-form .form-row input::placeholder,.review-form .form-row textarea::placeholder{color:#a9a398}
+.review-form .form-row select option{color:#191919}
+.rating-picker{display:flex;gap:7px}
+.rating-star{border:0;background:transparent;color:#68645c;font-size:27px;padding:0 2px;cursor:pointer}
+.rating-star.selected{color:#c7ad86}
+.review-consent{display:flex;gap:10px;align-items:flex-start;font-size:10px;line-height:1.6;color:#c9c2b7;margin:5px 0 20px}
+.review-consent input{margin-top:2px;accent-color:#c7ad86}
+.review-form button:disabled{opacity:.55;cursor:wait}
+.policies-section{background:#e9e4db}
+.policy-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.policy-card{background:#f4f1eb;padding:30px 25px;min-height:280px;display:flex;flex-direction:column;align-items:flex-start}
+.policy-number{font-size:9px;letter-spacing:.16em;color:#8d7b63}
+.policy-card h3{font:500 25px Manrope,sans-serif;letter-spacing:-.04em;margin:23px 0 10px}
+.policy-card p{font-size:11px;line-height:1.85;color:#716b63;margin:0 0 22px}
+.policy-card .text-link{margin-top:auto;font-size:9px}
+.policy-disclaimer{font-size:10px;line-height:1.7;color:#716b63;max-width:850px;margin:22px 0 0}
+.social-gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.social-tile{aspect-ratio:4/5;position:relative;background-size:cover;background-position:center;overflow:hidden}
+.social-tile:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(0,0,0,.62))}
+.social-tile span{position:absolute;z-index:1;bottom:16px;left:15px;color:#fff;font-size:9px;letter-spacing:.15em}
+.social-one{background-image:url("https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=700&q=80")}
+.social-two{background-image:url("https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80")}
+.social-three{background-image:url("https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=80")}
+.social-four{background-image:url("https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=700&q=80")}
+.social-actions{display:flex;gap:12px;margin-top:25px;flex-wrap:wrap}
+.social-actions .button{font-size:9px;padding:14px 16px}
+.admin-body{background:#f4f1eb;min-height:100vh;padding:40px 6%;font-family:"DM Sans",sans-serif;color:#191919}
+.admin-wrap{max-width:900px;margin:0 auto}
+.admin-wrap h1{font:600 36px Manrope,sans-serif;letter-spacing:-.06em}
+.admin-panel{background:#fff;padding:25px;margin:20px 0;border:1px solid #dedad2}
+.admin-panel input{width:100%;padding:12px;border:1px solid #d9d4cb;margin:8px 0 15px}
+.admin-review{padding:18px 0;border-top:1px solid #e5e0d7}
+.admin-review p{font-size:13px;line-height:1.7}
+.admin-actions{display:flex;gap:8px;flex-wrap:wrap}
+.admin-actions button{padding:10px 14px;border:0;cursor:pointer;background:#191919;color:white;font-size:11px}
+.admin-actions button.reject{background:#eee9e1;color:#191919}
+.admin-status{font-size:12px;color:#716b63}
+@media(max-width:800px){.review-list{grid-template-columns:repeat(2,1fr)}.policy-grid{grid-template-columns:1fr 1fr}.social-gallery{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.review-list{grid-template-columns:1fr}.review-form-wrap{grid-template-columns:1fr;gap:20px}.review-summary{align-items:flex-start;gap:10px;flex-direction:column}.policy-grid{grid-template-columns:1fr}.policy-card{min-height:0}.social-gallery{gap:8px}.social-actions{flex-direction:column}.social-actions .button{width:100%}}

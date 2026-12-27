@@ -91,3 +91,19 @@ For normal product updates, leave these files alone:
 - `script.js`
 
 Edit `products.js` and add photos in `images/products`.
+
+
+## New VELORA 2.0 sections
+The homepage now includes About VELORA, shipping information, returns information, made-to-order information, a size-guide explanation, customer reviews and Instagram/Facebook links.
+
+## Customer reviews
+Reviews require Cloudflare Pages Functions and a D1 database. Follow the setup steps in README.md. The admin page is:
+https://wearvelora.co.uk/admin/reviews.html
+
+Never share the REVIEW_ADMIN_TOKEN. New reviews stay pending until you approve them. Only approved reviews are public.
+
+## Policies and size information
+The website intentionally does not invent shipping prices, delivery estimates, return windows or garment measurements. Confirm those details before publishing a complete policy or accepting orders. The wording currently tells customers to contact VELORA for order-specific information and preserves statutory rights.
+
+## Social gallery
+The Instagram and Facebook buttons link to the official profiles. The current photo tiles are sample campaign images, not a live feed. Replace them with genuine VELORA photographs or connect a supported social feed service later.
